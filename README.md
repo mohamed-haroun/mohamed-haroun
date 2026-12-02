@@ -28,7 +28,7 @@ Passionate about creating robust, scalable web applications with Laravel. With o
 
 ## 💼 Professional Experience
 
-**Laravel Backend Developer** @ [ICN Globe](/) *(06/2024 - Present)*  
+**Laravel Backend Developer** @ [ICN Globe](https://icnglobe.com/) *(06/2024 - Present)*  
 - Developing and maintaining web applications using Laravel  
 - Designing and optimizing relational databases  
 
@@ -50,21 +50,30 @@ Graduated with B+ degree
 
 ---
 
+## 📦 Open Source
+
+| Package | Description |
+|---|---|
+| [laravel-paymob-hmac](https://github.com/mohamed-haroun/laravel-paymob-hmac) | Verify Paymob Accept payment callbacks (HMAC SHA-512) in Laravel |
+| [laravel-egypt-governorates](https://github.com/mohamed-haroun/laravel-egypt-governorates) | The 27 Egyptian governorates (ar/en), validation rule and select options |
+
+---
+
 ## 🌟 Recent Projects
 
 | Project | Description | Period |
 |---------|------------|--------|
-| [Estbn](/)| Car service application | 06/2024 - Present |
-| [Cognify](/)| Shadow teachers mobile app | 04/2024 - 06/2024 |
-| [Dokkan](/)| Multivendor e-commerce platform | 12/2023 - 03/2024 |
-| [YallaQuiz](/)| Exam and quiz platform | 10/2023 - 11/2025 |
+| Estbn | Car service application | 06/2024 - Present |
+| Cognify | Shadow teachers mobile app | 04/2024 - 06/2024 |
+| Dokkan | Multivendor e-commerce platform | 12/2023 - 03/2024 |
+| YallaQuiz | Exam and quiz platform | 10/2023 - 11/2025 |
 
 ---
 
 ## 📫 Let's Connect
 
 [![Email](https://img.shields.io/badge/Email-mohamedharoun230@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedharoun230@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-haroun-673b67122)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/mohamedharoun27)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohamed-haroun)
 
