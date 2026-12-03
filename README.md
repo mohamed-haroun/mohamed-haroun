@@ -78,7 +78,6 @@ Complete builds whose source is private. I can walk you through any of them.
 | Misk themes | Arabic RTL storefront themes for perfume and oud shops, one for Salla and one for Shopify: gift sets, a fragrance pyramid and an installments strip, all edited from the store's own theme editor. | Built · source private |
 | MasryBot | An Arabic-first marketing platform for small businesses and agencies: AI content and ad generation, publishing to Facebook and Instagram, email campaigns, a leads pipeline and per-client billing. | Built · source private |
 | Dobler | An AI clone app: it answers calls and WhatsApp messages in your voice, and joins and summarises meetings, with a Laravel API, an admin dashboard and a React Native app. | Built · source private |
-| SignIt | A trust-based agreements platform built as a modular monolith: identities, contracts and proposals, evidence, payments and reputation, each its own module with hexagonal boundaries. | In progress · source private |
 | ProjectFlow | A multi-tenant project management app: a tenant-scoped REST API, background jobs, Stripe billing, SAML single sign-on, SCIM provisioning, client portals and audit evidence. | Built · source private |
 | Snapbug | A bug-tracking product for software teams, built on Laravel and Livewire: clients register, file bugs against a project and follow them on a kanban board, engineers triage with statuses, comments and snoozing, and the app runs plans, coupons, invoices, API tokens, integrations and push notifications, with an admin panel over it. | Built · source private |
 | Masajid | A mosque platform on Laravel and Vue: a public site to find a mosque, its prayer times, events, janazah notices and Quran circles, a dashboard each mosque runs itself (prayer times, imams, followers, tasks, maintenance, complaints, circle sessions and attendance), and a platform admin that verifies mosques and manages countries, cities and regions. | Built · source private |
@@ -90,6 +89,7 @@ Still being built, or built to show rather than to sell.
 | Project | What it is | State |
 |---|---|---|
 | [Waqil](https://waqil.net) | A marketplace where a company requests services such as cleaning, security, maintenance and catering, receives offers from verified providers and compares them in one place. | In progress |
+| SignIt | A trust-based agreements platform built as a modular monolith: identities, contracts and proposals, evidence, payments and reputation, each its own module with hexagonal boundaries. | In progress · source private |
 | [Souq](https://github.com/mohamed-haroun/souq) | An Arabic-first, RTL storefront built in public on Laravel for Rust. | Early stage, in the open |
 | [DarsCloud](https://darscloud.com) | A course platform I built for teachers and instructors to sell their courses to students, with protected video lessons, shown as a working demo. | Demo |
 | [Pixelforge Studio](https://github.com/mohamed-haroun/pixelforge-studio) | A demo image-generation app where every generation is priced from provider token usage and charged exactly once. | Demo |
