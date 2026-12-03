@@ -1,8 +1,8 @@
 # Hi, I'm Mohamed AbdElaziz Haroun
 
-### Laravel Backend Developer · Fullstack Developer
+### Senior Backend Developer · Fullstack Developer
 
-I build Laravel backends: payments, REST APIs, Arabic and RTL commerce, and integrations that have to be correct the first time. Over three years of professional experience, most of it shipping production systems for Egyptian and Gulf businesses.
+I build Laravel backends: payments, REST APIs, Arabic and RTL commerce, and integrations that have to be correct the first time. Over five years of professional experience, most of it shipping production systems for Egyptian and Gulf businesses.
 
 **Open to freelance Laravel work** — [mohamedharoun230@gmail.com](mailto:mohamedharoun230@gmail.com) · [mohamedharoun.site](https://mohamedharoun.site)
 
