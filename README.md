@@ -48,14 +48,28 @@ composer require mohamed-haroun/laravel-rtl-starter
 
 ## 🛠 What I build
 
+### Live products
+What is running today, with a link you can open.
+
 | Project | What it is | State |
 |---|---|---|
 | [FatoraFlow](https://fatoraflow.com) | A receivables and collections system for companies that sell on credit: import invoices from Excel, per-customer statements, payment promises, disputes and aging reports, in Arabic and English. | Live |
 | [YallaQuiz](https://yallaquiz.com) | An Arabic question bank and exam platform for the Egyptian curriculum: questions by grade, subject and lesson, timed exams graded instantly, printable PDFs with answer keys, and classes for teachers. | Live |
 | [Laravel Visualizer](https://laravelvisualizer.online) | A learning platform for Laravel internals: guided visual modules, query profilers and code-health analysis. | Live |
 | [Miraty](https://miraty.online) | An Arabic self-discovery platform: short story-based experiences that give an initial reading of how you respond, with articles, short courses and a directory of specialists. | Live |
+
+### Client work
+Built for a client and delivered.
+
+| Project | What it is | State |
+|---|---|---|
 | [Khamatty](https://khamatty.com) | A live marketplace for surplus construction materials in Egypt, built for a client: sellers list excess stock, buyers browse by category and reach dealers directly, with seller and buyer accounts, a dealer directory and promoted listings, in Arabic and English. | Live · client project |
-| [Waqil](https://waqil.net) | A marketplace where a company requests services such as cleaning, security, maintenance and catering, receives offers from verified providers and compares them in one place. | In progress |
+
+### Built and ready as products
+Complete builds whose source is private. I can walk you through any of them.
+
+| Project | What it is | State |
+|---|---|---|
 | Drivemall | A 3D multivendor marketplace with merchant and admin dashboards, Arabic and English with full RTL. | [Case study](https://github.com/mohamed-haroun/drivemall-showcase) · source private |
 | CRM | A customer relationship system I built on Laravel: custom fields, an automation workflow engine, roles and permissions. | Built · source private |
 | ERP | A modular ERP I built on Laravel 12 and Vue 3: multi-company, double-entry accounting, procurement, sales, vendor and customer portals. | Built · source private |
@@ -69,6 +83,13 @@ composer require mohamed-haroun/laravel-rtl-starter
 | Snapbug | A bug-tracking product for software teams, built on Laravel and Livewire: clients register, file bugs against a project and follow them on a kanban board, engineers triage with statuses, comments and snoozing, and the app runs plans, coupons, invoices, API tokens, integrations and push notifications, with an admin panel over it. | Built · source private |
 | Masajid | A mosque platform on Laravel and Vue: a public site to find a mosque, its prayer times, events, janazah notices and Quran circles, a dashboard each mosque runs itself (prayer times, imams, followers, tasks, maintenance, complaints, circle sessions and attendance), and a platform admin that verifies mosques and manages countries, cities and regions. | Built · source private |
 | Centrly | A management system for private tutoring centres, built on Laravel, Filament and Livewire: students, teachers, subjects and groups, attendance, monthly payments with receipts and overdue tracking, expenses, daily and monthly financial reports, Excel exports, staff roles, audit logs, and a subscription per centre paid through Paymob. | Built · source private |
+
+### In progress and demos
+Still being built, or built to show rather than to sell.
+
+| Project | What it is | State |
+|---|---|---|
+| [Waqil](https://waqil.net) | A marketplace where a company requests services such as cleaning, security, maintenance and catering, receives offers from verified providers and compares them in one place. | In progress |
 | [Souq](https://github.com/mohamed-haroun/souq) | An Arabic-first, RTL storefront built in public on Laravel for Rust. | Early stage, in the open |
 | [DarsCloud](https://darscloud.com) | A course platform I built for teachers and instructors to sell their courses to students, with protected video lessons, shown as a working demo. | Demo |
 | [Pixelforge Studio](https://github.com/mohamed-haroun/pixelforge-studio) | A demo image-generation app where every generation is priced from provider token usage and charged exactly once. | Demo |
