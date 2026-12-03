@@ -74,17 +74,15 @@ composer require mohamed-haroun/laravel-rtl-starter
 
 ## 💼 Professional Experience
 
-**Laravel Backend Developer** @ [ICN Globe](https://icnglobe.com/) *(06/2024 - Present)*
-- Developing and maintaining web applications using Laravel
-- Designing and optimizing relational databases
+**Senior Backend Developer** @ ICN Globe *(06/2024 - Present)*
+- Build and maintain ESTBN, the company's car-service app for vehicle owners, on Laravel and MySQL.
+- Keep the work that runs without a person watching going: queue workers, the scheduler and Firebase push notifications.
+- Design and optimise the relational schema, and keep slow work off the request with queues and Redis.
 
 **Fullstack Developer** (Freelance) *(2021 - Present)*
-- Built various web applications for clients
-- End-to-end development from database design to frontend implementation
-
-**Backend Developer** @ El-Yasser Group *(2019 - 2020)*
-- Developed backend systems for company applications
-- Implemented secure and scalable solutions
+- Delivered [Khamatty](https://khamatty.com), a live marketplace for surplus building materials in Egypt: seller and buyer accounts, category browsing, a dealer directory, in Arabic and English.
+- Take clients from database design through to the frontend: Laravel and MySQL behind, Vue and Tailwind in front.
+- Arabic-first builds: RTL layouts, Egyptian and Gulf payment gateways, Arabic PDF invoices and WhatsApp order confirmations.
 
 ---
 
