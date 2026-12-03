@@ -56,8 +56,8 @@ composer require mohamed-haroun/laravel-rtl-starter
 | [Miraty](https://miraty.online) | An Arabic self-discovery platform: short story-based experiences that give an initial reading of how you respond, with articles, short courses and a directory of specialists. | Live |
 | [Waqil](https://waqil.net) | A marketplace where a company requests services such as cleaning, security, maintenance and catering, receives offers from verified providers and compares them in one place. | In progress |
 | Drivemall | A 3D multivendor marketplace with merchant and admin dashboards, Arabic and English with full RTL. | [Case study](https://github.com/mohamed-haroun/drivemall-showcase) · source private |
-| CRM | A customer relationship system I built on Laravel: custom fields, an automation workflow engine, roles and permissions. | Finished · source private |
-| ERP | A modular ERP I built on Laravel 12 and Vue 3: multi-company, double-entry accounting, procurement, sales, vendor and customer portals. | Finished · source private |
+| CRM | A customer relationship system I built on Laravel: custom fields, an automation workflow engine, roles and permissions. | Built · source private |
+| ERP | A modular ERP I built on Laravel 12 and Vue 3: multi-company, double-entry accounting, procurement, sales, vendor and customer portals. | Built · source private |
 | Mustache | A men's online store I built end to end: Laravel 12 with a Vue 3 storefront, Arabic and English with full RTL, Paymob and cash-on-delivery checkout, all 27 governorates with their own delivery fees, and stock reservations that stop a busy checkout from overselling. | Built · source private |
 | Matjari | An Arabic-first Laravel store for the Gulf: Moyasar, Tap and HyperPay payments, Tabby and Tamara installments, cash on delivery, Aramex and SMSA shipping across Saudi Arabia, the UAE and Kuwait, and Arabic PDF invoices. | Built · source private |
 | Misk themes | Arabic RTL storefront themes for perfume and oud shops, one for Salla and one for Shopify: gift sets, a fragrance pyramid and an installments strip, all edited from the store's own theme editor. | Built · source private |
