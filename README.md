@@ -46,13 +46,18 @@ composer require mohamed-haroun/laravel-rtl-starter
 
 ---
 
-## 🛠 What I'm building
+## 🛠 What I build
 
-| Project | What it is |
-|---|---|
-| [Laravel Visualizer](https://laravelvisualizer.online) | A learning platform for Laravel internals: guided visual modules, query profilers and code-health analysis. Live at laravelvisualizer.online. |
-| [Souq](https://github.com/mohamed-haroun/souq) | An Arabic-first, RTL storefront built in public on Laravel for Rust (Inertia + React + TypeScript). Early stage, developed in the open. |
-| [Pixelforge Studio](https://github.com/mohamed-haroun/pixelforge-studio) | A demo image-generation app (Laravel + Vue + Inertia) where every generation is priced from provider token usage and charged exactly once. Built as a take-home demo, not a product. |
+| Project | What it is | State |
+|---|---|---|
+| [FatoraFlow](https://fatoraflow.com) | A receivables and collections system for companies that sell on credit: import invoices from Excel, per-customer statements, payment promises, disputes and aging reports, in Arabic and English. | Live |
+| [YallaQuiz](https://yallaquiz.com) | An Arabic question bank and exam platform for the Egyptian curriculum: questions by grade, subject and lesson, timed exams graded instantly, printable PDFs with answer keys, and classes for teachers. | Live |
+| [Laravel Visualizer](https://laravelvisualizer.online) | A learning platform for Laravel internals: guided visual modules, query profilers and code-health analysis. | Live |
+| Drivemall | A 3D multivendor marketplace with merchant and admin dashboards, Arabic and English with full RTL. | [Case study](https://github.com/mohamed-haroun/drivemall-showcase) · source private |
+| CRM | A customer relationship system I built on Laravel: custom fields, an automation workflow engine, roles and permissions. | Finished · source private |
+| ERP | A modular ERP I built on Laravel 12 and Vue 3: multi-company, double-entry accounting, procurement, sales, vendor and customer portals. | Finished · source private |
+| [Souq](https://github.com/mohamed-haroun/souq) | An Arabic-first, RTL storefront built in public on Laravel for Rust. | Early stage, in the open |
+| [Pixelforge Studio](https://github.com/mohamed-haroun/pixelforge-studio) | A demo image-generation app where every generation is priced from provider token usage and charged exactly once. | Demo |
 
 ---
 
