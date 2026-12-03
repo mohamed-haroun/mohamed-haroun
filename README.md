@@ -54,6 +54,7 @@ composer require mohamed-haroun/laravel-rtl-starter
 | [YallaQuiz](https://yallaquiz.com) | An Arabic question bank and exam platform for the Egyptian curriculum: questions by grade, subject and lesson, timed exams graded instantly, printable PDFs with answer keys, and classes for teachers. | Live |
 | [DarsCloud](https://darscloud.com) | An Arabic platform where a teacher publishes and sells their courses to students, with protected video lessons and certificates. | Live |
 | [Laravel Visualizer](https://laravelvisualizer.online) | A learning platform for Laravel internals: guided visual modules, query profilers and code-health analysis. | Live |
+| [Waqil](https://waqil.net) | A marketplace where a company requests services such as cleaning, security, maintenance and catering, receives offers from verified providers and compares them in one place. | In progress |
 | Drivemall | A 3D multivendor marketplace with merchant and admin dashboards, Arabic and English with full RTL. | [Case study](https://github.com/mohamed-haroun/drivemall-showcase) · source private |
 | CRM | A customer relationship system I built on Laravel: custom fields, an automation workflow engine, roles and permissions. | Finished · source private |
 | ERP | A modular ERP I built on Laravel 12 and Vue 3: multi-company, double-entry accounting, procurement, sales, vendor and customer portals. | Finished · source private |
