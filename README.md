@@ -30,19 +30,23 @@ I build Laravel backends: payments, REST APIs, Arabic and RTL commerce, and inte
 
 ## 📦 Open Source
 
-Three packages, published on Packagist and installable with Composer.
+Four packages, published on Packagist and installable with Composer.
 
 | Package | What it does |
 |---|---|
 | [laravel-paymob-hmac](https://packagist.org/packages/mohamed-haroun/laravel-paymob-hmac) | Verify Paymob Accept payment callbacks (HMAC SHA-512) in Laravel, as middleware or as a plain class. |
 | [laravel-egypt-governorates](https://packagist.org/packages/mohamed-haroun/laravel-egypt-governorates) | The 27 Egyptian governorates in Arabic and English, with stable slugs, a validation rule and select options. |
 | [laravel-rtl-starter](https://packagist.org/packages/mohamed-haroun/laravel-rtl-starter) | An Arabic-first RTL kit for Laravel: locale middleware, an RTL Blade layout and Arabic validation messages. |
+| [laravel-zid](https://packagist.org/packages/mohamed-haroun/laravel-zid) | A client for the Zid store API: the OAuth flow with its rotating tokens, and products, orders, customers and webhooks. |
 
 ```bash
 composer require mohamed-haroun/laravel-paymob-hmac
 composer require mohamed-haroun/laravel-egypt-governorates
 composer require mohamed-haroun/laravel-rtl-starter
+composer require mohamed-haroun/laravel-zid
 ```
+
+There are also four free browser tools for Laravel developers, with nothing to install and no account: an N+1 detector with a query explainer, migrations to an ER diagram, a Laravel 13 upgrade checker and a package health check. They run entirely in the browser, so the code you paste never leaves your machine: [Free Laravel tools](https://mohamed-haroun.github.io/laravel-dev-tools/en/) ([source](https://github.com/mohamed-haroun/laravel-dev-tools)).
 
 ---
 
